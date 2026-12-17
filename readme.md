@@ -393,6 +393,10 @@ http://localhost:5174
 - Cart, order, and tracking workflows
 - Dynamic PDF invoice generation
 
+
+# Diagram
+<img width="6436" height="6528" alt="intensity4143-trendcart-diagram" src="https://github.com/user-attachments/assets/1d902cfc-618f-44eb-b402-5273b685d7d4" />
+
 ## Author
 
 **Pintu Kumar**
